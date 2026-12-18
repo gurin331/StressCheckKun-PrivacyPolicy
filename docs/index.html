@@ -1,1 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ストレスチェッ君のプライバシーポリシーです。">
+  <title>プライバシーポリシー | ストレスチェッ君</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --primary: #286b60;
+      --primary-light: #eaf4f1;
+      --text: #263238;
+      --muted: #64736f;
+      --border: #dce5e2;
+      --background: #f5f8f7;
+      --surface: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        "Noto Sans JP", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      line-height: 1.85;
+    }
+    .container {
+      width: min(900px, calc(100% - 32px));
+      margin: 36px auto 64px;
+    }
+    header, main, footer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+    header {
+      padding: 36px clamp(20px, 5vw, 48px);
+      border-top: 6px solid var(--primary);
+    }
+    .eyebrow {
+      color: var(--primary);
+      font-size: .88rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+    h1 {
+      margin: 8px 0 12px;
+      font-size: clamp(1.7rem, 5vw, 2.25rem);
+      line-height: 1.4;
+    }
+    .updated { color: var(--muted); font-size: .92rem; }
+    main { margin-top: 20px; padding: 28px clamp(20px, 5vw, 48px); }
+    h2 {
+      margin: 42px 0 14px;
+      padding: 0 0 9px;
+      border-bottom: 2px solid var(--border);
+      color: var(--primary);
+      font-size: 1.28rem;
+      line-height: 1.5;
+      scroll-margin-top: 18px;
+    }
+    h2:first-child { margin-top: 0; }
+    h3 { margin: 22px 0 8px; font-size: 1.04rem; }
+    p { margin: 10px 0; }
+    ul, ol { padding-left: 1.6em; }
+    li { margin: 3px 0; }
+    .toc {
+      padding: 20px 22px;
+      background: var(--primary-light);
+      border-radius: 12px;
+    }
+    .toc h2 { margin: 0 0 10px; border: 0; font-size: 1.15rem; }
+    .toc ol { columns: 2; column-gap: 32px; margin: 0; }
+    .toc li { break-inside: avoid; }
+    a { color: var(--primary); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .table-wrap { overflow-x: auto; margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; min-width: 480px; }
+    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: var(--primary-light); }
+    .placeholder {
+      padding: 12px 14px;
+      border-left: 4px solid #c28a28;
+      background: #fff8e9;
+      color: #624915;
+      border-radius: 4px;
+    }
+    footer { margin-top: 20px; padding: 20px 24px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 600px) {
+      .container { width: min(100% - 20px, 900px); margin-top: 12px; }
+      header, main { border-radius: 12px; }
+      .toc ol { columns: 1; }
+    }
+    @media print {
+      body { background: white; }
+      .container { width: 100%; margin: 0; }
+      header, main, footer { border: 0; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">ストレスチェッ君</div>
+      <h1>プライバシーポリシー</h1>
+      <p>本プライバシーポリシーは、ストレスチェッ君におけるユーザ情報の取扱いについて定めるものです。</p>
+      <p class="updated">最終更新日：2026年10月27日</p>
+    </header>
 
+    <main>
+      <nav class="toc" aria-label="目次">
+        <h2>目次</h2>
+        <ol>
+          <li><a href="#article1">基本方針</a></li>
+          <li><a href="#article2">取得する情報</a></li>
+          <li><a href="#article3">取得した情報の利用目的</a></li>
+          <li><a href="#article4">ChatGPT APIへのデータ送信</a></li>
+          <li><a href="#article5">歩数データの取得</a></li>
+          <li><a href="#article6">情報の保存・管理</a></li>
+          <li><a href="#article7">管理者による情報の閲覧</a></li>
+          <li><a href="#article8">ログ情報</a></li>
+          <li><a href="#article9">バックアップ</a></li>
+          <li><a href="#article10">ユーザによるデータ削除</a></li>
+          <li><a href="#article11">卒業研究におけるデータ利用</a></li>
+          <li><a href="#article12">研究終了後のデータ</a></li>
+          <li><a href="#article13">プライバシーポリシーの改定</a></li>
+          <li><a href="#article14">制定日・改定日</a></li>
+          <li><a href="#article15">運営者・お問い合わせ先</a></li>
+        </ol>
+      </nav>
+
+      <section>
+        <h2 id="article1">第1条（基本方針）</h2>
+        <p>本アプリでは、卒業研究および本アプリの機能提供に必要な範囲でユーザに関する情報を取得します。</p>
+        <p>取得した情報については、本プライバシーポリシーに定める目的の範囲で利用し、適切に管理します。</p>
+      </section>
+
+      <section>
+        <h2 id="article2">第2条（取得する情報）</h2>
+        <p>本アプリでは、現在の要件上、主に以下の情報を取得します。</p>
+        <h3>1. アカウント情報</h3>
+        <ul>
+          <li>ユーザID</li>
+          <li>メールアドレス</li>
+          <li>パスワード（bcryptによるハッシュ化を行った上で保存）</li>
+          <li>ニックネーム</li>
+          <li>最終ログイン日</li>
+          <li>権限</li>
+          <li>同意済み利用規約版</li>
+          <li>同意済みプライバシーポリシー版</li>
+        </ul>
+        <h3>2. 初回アンケート情報</h3>
+        <ul>
+          <li>年齢</li><li>性別</li><li>職業</li><li>平均睡眠時間</li>
+          <li>運動頻度</li><li>普段のストレス度</li><li>外出頻度</li><li>睡眠満足度</li>
+        </ul>
+        <h3>3. 行動データ</h3>
+        <ul><li>記録日時</li><li>アプリ起動頻度</li><li>歩数</li><li>睡眠時間</li></ul>
+        <h3>4. 状態データ</h3>
+        <ul><li>記録日時</li><li>ストレス値</li></ul>
+        <h3>5. AI分析結果</h3>
+        <ul><li>分析日時</li><li>ストレス状態</li><li>判定理由</li></ul>
+        <h3>6. 提案履歴</h3>
+        <ul><li>提案日時</li><li>ストレス軽減方法</li><li>提案内容</li></ul>
+        <h3>7. 実施結果</h3>
+        <ul><li>実施後ストレス値</li><li>ストレス変化量</li><li>実施日時</li></ul>
+        <h3>8. ストレス軽減効果分析結果</h3>
+        <ul><li>ユーザ特徴カテゴリ</li><li>ストレス軽減方法</li><li>平均ストレス変化量</li><li>分析日時</li></ul>
+        <h3>9. ログ情報</h3>
+        <ul>
+          <li>ログインに関する情報</li>
+          <li>エラーなどのシステムログ</li>
+          <li>管理者操作ログ（管理者ID、対象ユーザID、操作日時、変更対象項目、変更前の値、変更後の値）</li>
+        </ul>
+        <p>なお、管理者操作ログの変更前の値および変更後の値は、個人情報、行動・状態データおよび認証情報を含まない項目に限り記録します。これらの情報を含む項目については、変更前の値および変更後の値にNULLを設定します。</p>
+      </section>
+
+      <section>
+        <h2 id="article3">第3条（取得した情報の利用目的）</h2>
+        <p>取得した情報は、次の目的で利用します。</p>
+        <ol>
+          <li>ユーザのアカウントを管理するため</li>
+          <li>ユーザを認証し、本アプリを利用できるようにするため</li>
+          <li>ユーザのストレス状態をAIで分析するため</li>
+          <li>ユーザの状態に応じたストレス軽減方法を提案するため</li>
+          <li>ストレス軽減方法の実施前後の変化を記録するため</li>
+          <li>ストレス軽減方法ごとの効果を分析するため</li>
+          <li>過去の実施結果を次回以降のAIによる提案に活用するため</li>
+          <li>卒業研究における分析・評価を行うため</li>
+          <li>システムの障害や不正利用等を確認するため</li>
+          <li>管理者によるユーザ情報の変更履歴を記録し、システムの管理、障害対応および不正な操作の確認を行うため</li>
+          <li>利用規約およびプライバシーポリシーの同意状況を管理し、改定時に再同意が必要かを判定するため</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2 id="article4">第4条（ChatGPT APIへのデータ送信）</h2>
+        <p>本アプリでは、ストレス状態の分析およびストレス軽減方法の提案を行うため、必要なデータをOpenAIが提供するChatGPT APIへ送信します。</p>
+        <p>現在の要件では、以下の情報を送信します。</p>
+        <ul>
+          <li>初回アンケート結果</li>
+          <li>睡眠時間</li>
+          <li>歩数</li>
+          <li>アプリ起動頻度</li>
+          <li>ストレス値</li>
+          <li>データカテゴリ化機能によって分類されたカテゴリ情報</li>
+          <li>ユーザ本人の過去のストレス軽減方法についてバックエンドで集計した平均ストレス変化量</li>
+          <li>似た特徴を持つ他ユーザのストレス軽減方法についてバックエンドで集計した平均ストレス変化量</li>
+        </ul>
+        <p>他ユーザの情報を使用する場合は、ユーザID、メールアドレス、パスワード、ニックネーム等のユーザを直接識別するための情報を除外し、ストレス軽減方法およびバックエンドで集計した平均ストレス変化量など、ストレス軽減方法の提案に必要な情報のみを使用します。</p>
+        <p>ユーザID、メールアドレス、パスワード、ニックネームなど、ユーザを直接識別するための情報はChatGPT APIへ送信しません。</p>
+      </section>
+
+      <section>
+        <h2 id="article5">第5条（歩数データの取得）</h2>
+        <p>本アプリでは、AI分析に使用する行動データとして、スマートフォンから当日の歩数を取得します。</p>
+        <p>初めて歩数を取得する際には、ユーザに歩数データへのアクセス許可を求めます。</p>
+        <p>ユーザがアクセスを許可しなかった場合、端末から歩数を取得できなかった場合、または取得した歩数が異常値と判定された場合は、歩数を手動で入力する必要があります。</p>
+      </section>
+
+      <section>
+        <h2 id="article6">第6条（情報の保存・管理）</h2>
+        <p>取得した情報は、MySQLデータベースに保存します。</p>
+        <p>パスワードは平文で保存せず、bcryptを使用してハッシュ化します。</p>
+        <p>また、Androidアプリとサーバ間の通信にはHTTPSを使用し、MySQLへのアクセスはアプリから直接行わず、Python/FastAPIを経由して行います。</p>
+      </section>
+
+      <section>
+        <h2 id="article7">第7条（管理者による情報の閲覧）</h2>
+        <p>管理者は、システムの管理および卒業研究に必要な範囲で、以下の情報を閲覧できます。</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>対象</th><th>閲覧できる情報</th></tr></thead>
+            <tbody>
+              <tr><th>ユーザ</th><td>ユーザID、メールアドレス、ニックネーム、最終ログイン日、権限</td></tr>
+              <tr><th>行動データ</th><td>記録日時、アプリ起動頻度、歩数、睡眠時間</td></tr>
+              <tr><th>状態データ</th><td>記録日時、ストレス値</td></tr>
+              <tr><th>AI分析結果</th><td>分析日時、ストレス状態、判定理由</td></tr>
+              <tr><th>提案履歴</th><td>提案日時、ストレス軽減方法、提案内容</td></tr>
+              <tr><th>実施結果</th><td>実施後ストレス値、ストレス変化量、実施日時、実施したストレス軽減方法</td></tr>
+              <tr><th>初回アンケート</th><td>年齢、性別、職業、平均睡眠時間、運動頻度、普段のストレス度、外出頻度、睡眠満足度</td></tr>
+              <tr><th>ストレス軽減効果分析結果</th><td>ユーザ特徴カテゴリ、ストレス軽減方法、平均ストレス変化量、分析日時</td></tr>
+              <tr><th>管理者操作ログ</th><td>操作ログID、管理者ID、対象ユーザID、操作日時、変更対象項目、変更前の値、変更後の値</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>本研究の管理者は、システム管理および研究に必要な範囲で、ユーザ情報、行動データ、状態データ、AI分析結果、提案履歴、実施結果、初回アンケート結果、ストレス軽減効果分析結果および管理者操作ログを閲覧できるものとします。</p>
+        <p>ただし、ユーザのパスワードは管理者の閲覧対象としません。</p>
+        <p>管理者機能は、管理者権限を持つユーザのみが利用できるものとし、管理者権限を持たないユーザが利用できないように制限します。</p>
+      </section>
+
+      <section>
+        <h2 id="article8">第8条（ログ情報）</h2>
+        <p>本アプリでは、システムの障害発生時の原因調査、運用および不正な操作の確認のため、ログインログ、エラーログおよび管理者操作ログを記録します。</p>
+        <p>ログインログおよびエラーログには、ログイン状況やエラーなどの必要な情報のみを記録し、パスワードなどの認証情報やユーザの行動・状態データを記録しません。</p>
+        <p>管理者操作ログには、管理者ID、対象ユーザID、操作日時および変更対象項目を記録します。変更前の値および変更後の値は、個人情報、行動・状態データおよび認証情報を含まない項目に限り記録し、これらの情報を含む項目については、変更前の値および変更後の値にNULLを設定します。</p>
+        <p>ログインログおよびエラーログは発生日時から30日間、管理者操作ログは操作日時から30日間保存し、それぞれの保存期間を経過したログは自動的に削除します。</p>
+        <p>ユーザがアカウントを削除した場合、ログインログおよびエラーログのユーザID、ならびに管理者操作ログの対象ユーザIDをNULLに変更します。ログ自体は削除せず、ログインログおよびエラーログは発生日時から30日間、管理者操作ログは操作日時から30日間保持し、それぞれの保存期間を経過したログは自動的に削除します。削除したユーザIDおよび削除日時は、削除履歴として記録します。</p>
+      </section>
+
+      <section>
+        <h2 id="article9">第9条（バックアップ）</h2>
+        <p>データの消失に備えるため、データベースのフルバックアップを毎週月曜日に実施します。</p>
+        <p>それ以外の日は、直近のフルバックアップ以降に追加・変更されたデータを対象として、差分バックアップを1日1回実施します。</p>
+        <p>バックアップデータは過去14日分を保持し、保存期間を超えたものは古いものから削除します。</p>
+        <p>データベースに障害が発生した場合は、最新のフルバックアップおよび差分バックアップを使用して復旧します。</p>
+      </section>
+
+      <section>
+        <h2 id="article10">第10条（ユーザによるデータ削除）</h2>
+        <p>ユーザは、メールアドレスおよびパスワードによる本人確認を行い、認証に成功した場合に、自身のアカウントを削除できます。</p>
+        <p>アカウント削除の対象は、以下の情報とします。</p>
+        <ul>
+          <li>ユーザ情報</li><li>行動データ</li><li>状態データ</li><li>AI分析結果</li>
+          <li>提案履歴</li><li>実施結果</li><li>初回アンケート結果</li>
+        </ul>
+        <p>ログ情報は削除対象とせず、ユーザIDが記録されている場合は、ユーザIDをNULLに更新した上で、定められた保存期間まで保持します。また、削除履歴として削除したユーザIDおよび削除日時を保存します。</p>
+        <p>削除対象のデータがバックアップに含まれている場合は、バックアップの保存期間内に限り、障害発生時の復旧用として保持します。これらのデータは、通常のアプリ利用や研究の分析には使用しません。保存期間が終了した後、該当するバックアップを削除します。</p>
+        <p>アカウント削除後は、当該ユーザに紐づく研究用データを研究の分析対象から除外します。また、アカウント削除によって実施結果が削除された場合は、残っている実施結果から平均ストレス変化量を再計算し、ストレス軽減効果分析結果を更新します。</p>
+        <p class="placeholder"><strong>公開前の確認事項：</strong>Google Playの要件に対応するため、アプリを利用せずにWebからアカウント削除を申請できるページまたは窓口を用意し、その具体的なURL・手順をこの条文に追記してください。現時点では申請先を確定していないため、URLは記載していません。</p>
+      </section>
+
+      <section>
+        <h2 id="article11">第11条（卒業研究におけるデータ利用）</h2>
+        <p>本アプリで取得したデータは、卒業研究において以下の目的で利用します。</p>
+        <ul>
+          <li>AIによるストレス状態の分析</li>
+          <li>入力条件によるAIの分析・提案結果の変化の検証</li>
+          <li>ユーザの特徴とストレス軽減効果との関係の分析</li>
+          <li>ストレス軽減方法の実施前後におけるストレス状態の変化の分析</li>
+        </ul>
+        <p>研究用データを分析する際は、メールアドレスやニックネームなど、ユーザを直接特定できる情報を使用せず、ユーザIDなどの識別子を用いて管理します。</p>
+        <p>なお、アカウントを削除したユーザの研究用データは、研究の分析対象から除外します。</p>
+      </section>
+
+      <section>
+        <h2 id="article12">第12条（研究終了後のデータ）</h2>
+        <p>卒業研究に使用した個人関連データおよび研究用データは、卒業研究の発表・審査が完了するまで保存し、発表・審査完了時点で、稼働中のデータベース、研究用に抽出したデータおよびバックアップに保存されたデータをすべて削除します。</p>
+        <p>研究用データを管理する際は、メールアドレスやニックネームなど、ユーザを直接特定できる情報を使用せず、研究用の識別子を用いて管理します。</p>
+        <p>なお、アカウントを削除したユーザの研究用データは、研究の分析対象から除外します。</p>
+      </section>
+
+      <section>
+        <h2 id="article13">第13条（プライバシーポリシーの改定）</h2>
+        <p>本研究チームは、研究内容や本アプリの仕様変更等に伴い、本プライバシーポリシーの内容を変更する場合があります。</p>
+        <p>本プライバシーポリシーを変更した場合は、本アプリ内で変更内容を通知します。</p>
+        <p>取得するユーザ情報、情報の利用目的、ChatGPT APIなどの外部サービスへ送信する情報その他ユーザ情報の取扱いについて重要な変更が生じた場合は、変更後のプライバシーポリシーを表示し、ユーザから改めて同意を取得します。</p>
+        <p>ユーザが変更後のプライバシーポリシーに同意しない場合は、本アプリの利用を継続できないものとします。</p>
+      </section>
+
+      <section>
+        <h2 id="article14">第14条（制定日・改定日）</h2>
+        <ul>
+          <li>制定：令和8年10月1日</li>
+          <li>改定：令和8年10月5日</li>
+          <li>改定：令和8年10月8日</li>
+          <li>改定：令和8年10月19日</li>
+          <li>改定：令和8年10月21日</li>
+          <li>改定：令和8年10月22日</li>
+          <li>改定：令和8年10月26日</li>
+          <li>改定：令和8年10月27日</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 id="article15">第15条（運営者・お問い合わせ先）</h2>
+        <p>本アプリの運営者および本プライバシーポリシーに関するお問い合わせ先は、以下のとおりです。</p>
+        <ul>
+          <li>アプリ名：ストレスチェッ君</li>
+          <li>運営者：[運営者名を記載]</li>
+          <li>お問い合わせ先：[問い合わせ用メールアドレスを記載]</li>
+        </ul>
+        <p class="placeholder">公開前に、運営者名と実際に連絡を受け取れるメールアドレスへ置き換えてください。</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>ストレスチェッ君 プライバシーポリシー</p>
+    </footer>
+  </div>
+</body>
+</html>
