@@ -1,0 +1,2 @@
+# StressCheckKun-PrivacyPolicy
+ストレスチェッ君のプライバシーポリシー
